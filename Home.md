@@ -16,4 +16,4 @@ Run from source code:
 4. Type ```python -m SimpleHTTPServer 8000``` 8000 = Port
 5. Open Browser and type http://localhost:8000
 
-In the NecrobotJavanHawk, the url on the config page should match the port you configured on bot side (both have the same default).
+> In the NecrobotJavanHawk, the url on the config page should match the port you configured on bot side (both have the same default).
