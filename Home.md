@@ -1,3 +1,5 @@
+This wiki under build, please create issue if you found problem
+
 Now you can run from source without simple web server, just go folder /app/index.html and open it to your browser (I just maintenance webkit browser like chrome family)
 
 Run from source code:
