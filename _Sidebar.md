@@ -3,4 +3,4 @@
   - Download
   - How to Update
   - Run form source
-- F A Q
+- [F A Q](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/FAQ)
