@@ -1,4 +1,4 @@
-- Welcome
+- [Welcome](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki)
 - Getting Started
   - Download
   - How to Update
