@@ -1,8 +1,19 @@
-This wiki under build, please create issue if you found problem
+### Getting Started
+JavanHawk like a Pokemon Manager, integrated with some Windows Bot (Necrobot Forked, PokeMobBot etc). And support snipe mode, using msniper protocol.
 
+### Download
+Download bin code from [Release Page](https://github.com/AndikaTanpaH/NecrobotJavanHawk/releases), at now just support operating system windows (.exe). Maybe later will support mac (.pkg) or linux debian/ubuntu (.deb).
+
+JavanHawk with 2 base code, very recomended to use release after v1.0.0 :+1: 
+- [Release v1.0.0++](https://github.com/AndikaTanpaH/NecrobotJavanHawk/releases/download/v1.0.0/JavanHawk-v1.0.0.zip)
+- [Release v0.8.20-v0.9.26](https://github.com/AndikaTanpaH/NecrobotJavanHawk/releases/download/v0.8.20/InstallerJavanHawk-v0.8.20.zip) (Old version not maintenance again)
+
+### How to Update
+For update to latest version download UpdateOnlyJavanHawk-vX.X.X.zip, extract to main directory JavanHawk and run UpdaterJavanHawk-vXXX.exe. "Updater only" mean no need download a full file of JavanHawk, just need download the update main source/patch file.
+
+### Run from source code
 Now you can run from source without simple web server, just go folder /app/index.html and open it to your browser (I just maintenance webkit browser like chrome family)
 
-Run from source code:
 ####A. Node.js
 1. Install [Node.js](https://nodejs.org/en/download/)
 2. Start the node command line
