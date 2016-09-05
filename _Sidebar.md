@@ -5,4 +5,4 @@
   - [Run form source](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#run-from-source-code)
 - [GUI Menu Information](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/GUI)
 - [F A Q](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/FAQ)
-- [Gallery](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/gallery)
+- [Gallery](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/Gallery)
