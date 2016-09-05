@@ -1,6 +1,8 @@
 - [Getting Started](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#getting-started)
   - [Download](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#download)
+  - [How to Run](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#how-to-run)
   - [How to Update](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#how-to-update)
   - [Run form source](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#run-from-source-code)
 - [GUI Menu Information](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/GUI)
 - [F A Q](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/FAQ)
+- [Gallery](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/gallery)
