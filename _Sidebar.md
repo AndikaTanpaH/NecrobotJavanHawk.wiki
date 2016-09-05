@@ -3,4 +3,5 @@
   - Download
   - How to Update
   - Run form source
+- [GUI Menu Information](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/GUI)
 - [F A Q](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/FAQ)
