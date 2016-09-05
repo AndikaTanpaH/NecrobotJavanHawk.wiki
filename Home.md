@@ -11,6 +11,16 @@ JavanHawk with 2 base code, very recomended to use release after v1.0.0 :+1:
 ### How to Run
 After you [download](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki#download), extracted the .zip file. And find JavanHawk.exe click to run it (no need install to your computer). For how to use JavanHawk you can read from this [GUI Menu Information](https://github.com/AndikaTanpaH/NecrobotJavanHawk/wiki/GUI).
 
+Make sure to enable UseWebsocket on necrobot config.json
+> "UseWebsocket": true,
+>
+> "WebSocketPort": 14251,
+
+Note:
+> In the JavanHawk, the url on the config page should match the port you configured on bot side (both have the same default).
+
+For snipe dont forget to disable HumanWalkingSnipe on necrobot config.json
+
 ### How to Update
 For update to latest version download UpdateOnlyJavanHawk-vX.X.X.zip, extract to main directory JavanHawk and run UpdaterJavanHawk-vXXX.exe. "Updater only" mean no need download a full file of JavanHawk, just need download the update main source/patch file.
 
@@ -31,5 +41,3 @@ Now you can run from source without simple web server, just go folder /app/index
 3. Navigate to your NecrobotJavanHawk/app folder
 4. Type ```python -m SimpleHTTPServer 8000``` 8000 = Port
 5. Open Browser and type http://localhost:8000
-
-> In the NecrobotJavanHawk, the url on the config page should match the port you configured on bot side (both have the same default).
