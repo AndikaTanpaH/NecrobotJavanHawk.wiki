@@ -1,1 +1,1 @@
-@2016 JavanHawk
+©2016 JavanHawk
